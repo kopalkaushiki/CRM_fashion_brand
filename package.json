@@ -4,9 +4,9 @@
   "description": "AI-Native Mini CRM with stubbed channel service",
   "main": "crm-server.js",
   "scripts": {
-    "start": "node crm-server.js",
+    "start": "node init && node crm-server.js",
     "channel": "node channel-stub-server.js",
-    "dev": "node crm-server.js & node channel-stub-server.js"
+    "dev": "node init && node crm-server.js & node channel-stub-server.js"
   },
   "dependencies": {
     "@supabase/supabase-js": "^2.49.1",

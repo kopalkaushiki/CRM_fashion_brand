@@ -7,6 +7,7 @@ Tasks:
   generate-chart    — matplotlib pre/post engagement chart from Supabase
 """
 
+import utils.session
 import argparse
 import json
 import os
