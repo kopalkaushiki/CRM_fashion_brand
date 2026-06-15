@@ -1,0 +1,17 @@
+{
+  "name": "fashion-brand-mini-crm",
+  "version": "1.0.0",
+  "description": "AI-Native Mini CRM with stubbed channel service",
+  "main": "crm-server.js",
+  "scripts": {
+    "start": "node crm-server.js",
+    "channel": "node channel-stub-server.js",
+    "dev": "node crm-server.js & node channel-stub-server.js"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.49.1",
+    "axios": "^1.7.9",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2"
+  }
+}
